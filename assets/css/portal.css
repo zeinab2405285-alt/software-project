@@ -1,0 +1,46 @@
+/* portal.css - small additions to the shared design system for the PHP pages */
+.panel input, .panel select, .panel textarea { margin-bottom: 0; }
+.panel + .panel, .stats-grid + .panel, .box + .panel { margin-top: 18px; }
+.page-content > .panel { margin-bottom: 18px; }
+.form-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.password-wrap { position: relative; display: block; }
+.password-wrap input { padding-right: 58px; }
+.password-wrap .password-toggle { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); justify-self: auto; }
+.box.success a, .box a { color: inherit; font-weight: 800; }
+.inline-form { display: inline; margin: 0; }
+.right { text-align: right; }
+.credit-meter { display: inline-flex; align-items: center; gap: 10px; background: #fff; border: 1px solid var(--line); border-radius: 30px; padding: 8px 14px; font-size: 12px; font-weight: 700; color: var(--navy); }
+.credit-meter .bar-track { width: 90px; }
+.credit-meter.full { color: var(--red); }
+.course-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+.course-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-md); padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px; }
+.course-card h4 { margin: 0; color: var(--navy); font-size: 14px; }
+.course-card .code { color: var(--teal-dark); font-weight: 800; font-size: 11px; letter-spacing: .5px; }
+.course-card dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0; font-size: 11px; color: var(--muted); }
+.course-card dd { margin: 0; color: var(--ink); }
+.course-card .btn { margin-top: auto; }
+.tag { display: inline-block; background: #eaf1f4; color: var(--navy); border-radius: 20px; padding: 3px 9px; font-size: 10px; font-weight: 700; }
+.tag.warn { background: #ffeded; color: var(--red); }
+.mark-input { width: 80px; }
+.total-cell { font-weight: 800; color: var(--navy); }
+.warn-text { color: var(--red); font-weight: 700; }
+.edit-details { margin-top: 12px; border-top: 1px dashed var(--line); padding-top: 10px; }
+.edit-details summary { cursor: pointer; color: var(--teal-dark); font-weight: 700; font-size: 12px; }
+.edit-details form { margin-top: 12px; }
+.segmented { display: flex; gap: 14px; }
+.segmented label { display: inline-flex; grid-template-columns: none; align-items: center; gap: 5px; font-weight: 600; }
+.segmented input { width: auto; }
+.transcript { max-width: 900px; margin: 0 auto; }
+.transcript h2 { color: var(--navy); margin: 0 0 4px; }
+.schedule-item { display: flex; justify-content: space-between; padding: 11px 0; border-top: 1px solid var(--line); font-size: 12px; }
+.schedule-item:first-of-type { border-top: 0; }
+.alert-row td { background: #fff8f8; }
+.dashboard-grid > * { min-width: 0; }
+.field-hint { color: var(--muted); font-size: 11px; font-weight: 400; }
+@media (max-width: 760px) { .form-grid.cols-3 { grid-template-columns: 1fr; } }
+@media print {
+  .sidebar, .topbar, .noprint, .main-area footer, .box { display: none !important; }
+  .page-content { padding: 0; }
+  .panel { box-shadow: none; border: 0; }
+  body { background: #fff; }
+}
